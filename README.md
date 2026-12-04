@@ -62,3 +62,13 @@ SpecStream (2026). SaaS AI subprocessors and trust center graph 2026. https://gi
 ## Licence
 
 Code MIT. Data CC BY 4.0, with attribution to SpecStream and a link to [specstream.ai/data/subprocessors](https://specstream.ai/data/subprocessors).
+
+## Related data and plans
+
+* Vendor due diligence: [DORA Register of Information template](https://specstream.ai/dora-register-of-information-template), [EU AI Act vendor inventory](https://specstream.ai/eu-ai-act-vendor-inventory) and the [Subprocessor Monitor](https://specstream.ai/subprocessor-monitor)
+* Open samples with DOIs: [SaaS AI subprocessors and trust center graph 2026](https://zenodo.org/records/24809746) and [SaaS tech churn and vendor switching signals 2026](https://zenodo.org/records/24810779)
+* API reference, quickstarts and the MCP server: [specstream.ai/docs](https://specstream.ai/docs)
+* Every request ready to run in Postman: [SpecStream API collection](https://www.postman.com/specstream-9463290/specstream/collection/b1o0cmn/specstream-api)
+* Ready datasets searched in plain words: [dataset finder](https://specstream.ai/tools/dataset-finder)
+* Current offers: [specstream.ai/deals](https://specstream.ai/deals)
+* Monthly plans: Starter $49, Growth $199 and Scale $499, each fee paid back as API credit; Enterprise from $2,500 a month. Every new account starts with $2 of credit, no card: [specstream.ai/pricing](https://specstream.ai/pricing)
